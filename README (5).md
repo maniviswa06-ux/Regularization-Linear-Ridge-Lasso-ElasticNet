@@ -12,7 +12,7 @@
 
 </div>
 
-![Project banner](assets/regularization-banner.png)
+![Project banner](regularization-banner.png)
 
 ## Overview
 
